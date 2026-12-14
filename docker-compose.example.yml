@@ -1,0 +1,26 @@
+services:
+  syslog-ng:
+    image: dgcosenza/syslog-ng:latest
+    container_name: syslog-ng
+    restart: unless-stopped
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    tmpfs:
+      - /run/syslog-ng:uid=1000,gid=1000,mode=0750
+      - /tmp:noexec,nosuid,size=16m
+    volumes:
+      - syslog_logs:/var/log/syslog-ng
+      - syslog_state:/var/lib/syslog-ng
+      - ./conf.d:/etc/syslog-ng/conf.d:ro
+    ports:
+      - "5514:5514/udp"
+      - "6601:6601/tcp"
+    environment:
+      TZ: UTC
+
+volumes:
+  syslog_logs:
+  syslog_state:
