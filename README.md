@@ -54,7 +54,17 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Component | Resolved Version |
 | --- | --- |
 | syslog-ng | `4.13.1` |
-| Base OS | `Debian 13 (trixie-slim)` |
+| Base OS | `Debian 13.8 (trixie-slim)` |
+| Architectures | `linux/amd64, linux/arm64` |
+| Compressed size (per arch) | `amd64: 40.0 MB, arm64: 40.4 MB` |
+| Last verified build (UTC) | `2026-12-14` |
+| Published multi-arch digest | `dgcosenza/syslog-ng@sha256:12d60620e6cde653c4a2c0d0f0389f4c23ac0082fa3258c5f2f6c90ab27d4085` |
+| GHCR mirror | `ghcr.io/dgcosenza/syslog-ng@sha256:12d60620e6cde653c4a2c0d0f0389f4c23ac0082fa3258c5f2f6c90ab27d4085` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/syslog-ng@sha256:12d60620e6cde653c4a2c0d0f0389f4c23ac0082fa3258c5f2f6c90ab27d4085` |
+| Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (13 upstream-unfixed) |
+
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-12064`, `CVE-2026-16742`, `CVE-2026-54369`, `CVE-2026-76642`, `CVE-2026-78408`, `CVE-2026-78409` (+3 more in CI artifacts).
 <!-- versions:end -->
 
 ---
