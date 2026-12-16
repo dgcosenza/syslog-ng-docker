@@ -58,14 +58,14 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 40.0 MB, arm64: 40.4 MB` |
-| Last verified build (UTC) | `2026-12-14` |
-| Published multi-arch digest | `dgcosenza/syslog-ng@sha256:1ed9e3ae80950681154ec3eb9f82353d3f84630d790ff8d568ddac5b00e8646a` |
-| GHCR mirror | `ghcr.io/dgcosenza/syslog-ng@sha256:1ed9e3ae80950681154ec3eb9f82353d3f84630d790ff8d568ddac5b00e8646a` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/syslog-ng@sha256:1ed9e3ae80950681154ec3eb9f82353d3f84630d790ff8d568ddac5b00e8646a` |
+| Last verified build (UTC) | `2026-12-16` |
+| Published multi-arch digest | `dgcosenza/syslog-ng@sha256:3e5b521b9d5f797e3f9b0affede8e7a7cf4d97016a1aa13aa4c5a1d19dd16067` |
+| GHCR mirror | `ghcr.io/dgcosenza/syslog-ng@sha256:3e5b521b9d5f797e3f9b0affede8e7a7cf4d97016a1aa13aa4c5a1d19dd16067` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/syslog-ng@sha256:3e5b521b9d5f797e3f9b0affede8e7a7cf4d97016a1aa13aa4c5a1d19dd16067` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (13 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (14 upstream-unfixed) |
 
-Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-12064`, `CVE-2026-16742`, `CVE-2026-54369`, `CVE-2026-76642`, `CVE-2026-78408`, `CVE-2026-78409` (+3 more in CI artifacts).
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-12064`, `CVE-2026-16742`, `CVE-2026-54369`, `CVE-2026-76642`, `CVE-2026-78408`, `CVE-2026-78409` (+4 more in CI artifacts).
 <!-- versions:end -->
 
 ---
