@@ -29,6 +29,7 @@
 [![Upstream License](https://img.shields.io/badge/upstream-GPL--2.0--or--later-green?logo=opensourceinitiative&logoColor=white)](https://github.com/syslog-ng/syslog-ng/blob/master/COPYING)
 [![GitHub Issues](https://img.shields.io/github/issues/dgcosenza/syslog-ng-docker?logo=github)](https://github.com/dgcosenza/syslog-ng-docker/issues)
 [![FNX Labs Catalog](https://img.shields.io/badge/catalog-FNX%20Labs-0b1020?logo=githubpages&logoColor=white)](https://dgcosenza.github.io/)
+[![Retention Policy](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fretention.json)](https://dgcosenza.github.io/#retention-policy)
 
 A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container image of [syslog-ng](https://www.syslog-ng.com/) compiled with OpenSSL TLS, JSON, HTTP destination, PCRE2, and system `libivykis`. Maintained by **Daniel G. Cosenza from FNX Labs**.
 
@@ -82,6 +83,8 @@ Identical OCI digests are published to **Docker Hub** (`dgcosenza/syslog-ng`), *
 | `<version>` (e.g. `4.13.1`) | Moving | Latest Debian 13 rebuild of that syslog-ng release. |
 | `4` | Moving | Latest verified syslog-ng 4.x build. |
 | `latest` | Moving | Latest verified syslog-ng build. |
+
+**Retention policy:** Floating/series tags (`latest`, version series) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays — see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
 
 **Production pinning:** Pin by immutable digest:
 
