@@ -4,6 +4,15 @@ All notable changes to `dgcosenza/syslog-ng` are documented in this file.
 
 Maintained by **Daniel G. Cosenza from FNX Labs**.
 
+## [4.13.1] - 2026-12-25
+
+### Automated Daily Build
+- Verified components: syslog-ng `4.13.1`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream status: refreshed base OS, dependencies, and supply-chain attestations.
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (21 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/syslog-ng@sha256:24b041f2807dbe6a065679ed50e1bfc5b0b3650684bf766e1b999c9a56644d52` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
 ## [4.13.1] - 2026-12-24
 
 ### Automated Daily Build
