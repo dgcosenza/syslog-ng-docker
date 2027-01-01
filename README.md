@@ -31,6 +31,8 @@
 [![FNX Labs Catalog](https://img.shields.io/badge/catalog-FNX%20Labs-0b1020?logo=githubpages&logoColor=white)](https://dgcosenza.github.io/)
 [![Retention Policy](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fretention.json)](https://dgcosenza.github.io/#retention-policy)
 
+> **What it is for (Observability & Alerts):** Centralized log collector and router that ingests syslog, TLS, JSON, and HTTP events from servers and network gear, filters them, and forwards them to storage or SIEMs.
+
 A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container image of [syslog-ng](https://www.syslog-ng.com/) compiled with OpenSSL TLS, JSON, HTTP destination, PCRE2, and system `libivykis`. Maintained by **Daniel G. Cosenza from FNX Labs**.
 
 - **Docker Hub:** [`dgcosenza/syslog-ng`](https://hub.docker.com/r/dgcosenza/syslog-ng)
@@ -84,7 +86,7 @@ Identical OCI digests are published to **Docker Hub** (`dgcosenza/syslog-ng`), *
 | `4` | Moving | Latest verified syslog-ng 4.x build. |
 | `latest` | Moving | Latest verified syslog-ng build. |
 
-**Retention policy:** Floating/series tags (`latest`, version series) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays — see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
+**Retention policy:** Floating/series tags (`latest`, version series) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays - see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
 
 **Production pinning:** Pin by immutable digest:
 
@@ -199,5 +201,5 @@ docker buildx build \
 
 ## License
 
-- **Packaging, Dockerfile, scripts, and CI workflows:** [MIT License](https://github.com/dgcosenza/syslog-ng-docker/blob/main/LICENSE) — copyright **Daniel G. Cosenza from FNX Labs**.
-- **Upstream application (syslog-ng):** `GPL-2.0-or-later` — see [`THIRD-PARTY-NOTICES.md`](https://github.com/dgcosenza/syslog-ng-docker/blob/main/THIRD-PARTY-NOTICES.md) and [upstream license](https://github.com/syslog-ng/syslog-ng/blob/master/COPYING).
+- **Packaging, Dockerfile, scripts, and CI workflows:** [MIT License](https://github.com/dgcosenza/syslog-ng-docker/blob/main/LICENSE) - copyright **Daniel G. Cosenza from FNX Labs**.
+- **Upstream application (syslog-ng):** `GPL-2.0-or-later` - see [`THIRD-PARTY-NOTICES.md`](https://github.com/dgcosenza/syslog-ng-docker/blob/main/THIRD-PARTY-NOTICES.md) and [upstream license](https://github.com/syslog-ng/syslog-ng/blob/master/COPYING).
